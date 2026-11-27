@@ -46,7 +46,7 @@ def ai_kpi_generator(columns,instructions):
         print(f"An unexpected error occurred: {e}")
 
 def to_markdown(file_name,response):
-    dir_path = pathlib.Path.cwd() / "markdowns"
+    dir_path = pathlib.Path.cwd() / "dashboard markdowns"
     dir_path.mkdir(parents=True, exist_ok=True)
     file_name = file_name.strip('.csv')
     filename = f"{file_name.upper()}_response_{datetime.now().strftime('%Y%m%d_%H%M%S')}.md"

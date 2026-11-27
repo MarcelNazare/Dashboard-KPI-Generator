@@ -10,7 +10,7 @@ wheels/
 .venv
 .env
 
-markdowns/
-markdowns
+dashboard markdowns/
+dashboard markdowns
 .obsidian/
 .vscode/
